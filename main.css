@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width:100%;
+}
+
+.title-container {
+    background:blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    font-family: helvetica;
+    height:500px
+}
+
+.title {
+    /* background-color: green; */
+    font-size: 30vw;
+    font-weight: bold;
+   
+}
+
+.button-container {
+     /* background:green; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    font-family: helvetica;
+    height:100px
+}
+
+.button {
+    background:pink;
+    padding: 10px;
+    height:40px;
+    width:40px;
+}
