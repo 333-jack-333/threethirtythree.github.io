@@ -13,6 +13,40 @@ body {
   overflow: hidden;
 }
 
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: white; 
+}
+::-webkit-scrollbar-thumb {
+  background: black; 
+}
+::-webkit-scrollbar-thumb:hover {
+  background: black; 
+}
+
+.header{
+  /* background-color: red; */
+ display: flex;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  top:0;
+  width: 97vw;
+  margin: 20px;
+  font-family: helvetica;
+  /* font-weight: bold; */
+  user-select: none
+}
+.header-title{
+  margin: 10px;
+  transition: transform .2s;
+}
+.header-title:hover{
+  transform: scale(1.2);
+}
+
 .footer {
   /* background:red; */
   display: flex;
@@ -21,24 +55,34 @@ body {
   margin: 20px;
   font-family: helvetica;
   /* font-weight: bold; */
+  user-select: none
 }
-
 .about {
   /* background:blue; */
    display: flex;
    margin: 10px;
+   transition: transform .2s;
 }
-
+.about:hover {
+  transform: scale(1.2);
+}
 .clients {
   /* background:blue; */
    display: flex;
     margin: 10px;
+    transition: transform .2s;
 }
-
+.clients:hover {
+  transform: scale(1.2);
+}
 .contact {
   /* background:blue; */
    display: flex;
     margin: 10px;
+    transition: transform .2s;
+}
+.contact:hover {
+  transform: scale(1.2);
 }
 
 .content {
@@ -53,7 +97,7 @@ body {
   flex-wrap:wrap;
   justify-content: center;
   align-items: center;
-  width: 35%;
+  width: 76%;
   height: 65vh;
  overflow:auto
 }
@@ -84,3 +128,8 @@ body {
   transform: scale(1.2);
   filter:none;
 } */
+
+a {
+  color:black;
+  text-decoration: none
+}
